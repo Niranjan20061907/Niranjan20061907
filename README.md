@@ -1,209 +1,97 @@
 <div align="center">
-  <h1 style="font-size: 3.5rem; font-weight: bold; margin-bottom: 0;">NIRANJAN K</h1>
-  <h3 style="font-weight: normal; margin-top: 0;">SOFTWARE ENGINEER | CYBERSECURITY | SYSTEMS PROGRAMMING</h3>
 
-  <p>
-    <a href="https://www.linkedin.com/in/niranjan-krishnarajarajan-768625332/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="mailto:k.niranjan2006@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-    <a href="https://github.com/Niranjan20061907">
-      <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-  </p>
+<img src="assets/banner.svg" width="100%" alt="Niranjan K: cyber developer working across security engineering, AI and intelligent systems, and software research" />
 
-  <br />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1600&color=00FF9C&center=true&vCenter=true&width=760&height=36&lines=Detecting+attacks+in+nginx+logs%2C+request+by+request;Hardening+Windows+endpoints+against+CIS+benchmarks;Benchmarking+RL+agents+against+analytical+baselines;Measure+first.+Claim+second." alt="Detecting attacks in nginx logs. Hardening Windows endpoints against CIS benchmarks. Benchmarking RL agents against analytical baselines." />
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3F8CFF&center=true&vCenter=true&width=650&lines=Building+Secure%2C+Air-Gapped+Systems;Hardening+Windows+%2F+OT+%2F+SCADA+Endpoints;Full-Stack+%2B+Systems-Level+Engineering;CIS+Benchmark+Compliance+Automation" alt="Typing SVG" />
+<a href="https://www.linkedin.com/in/niranjan-krishnarajarajan-768625332/"><img src="https://img.shields.io/badge/LinkedIn-Niranjan_K-0D1219?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=080B10" alt="LinkedIn" /></a>
+<a href="mailto:k.niranjan2006@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0D1219?style=for-the-badge&logo=gmail&logoColor=00FF9C&labelColor=080B10" alt="Email" /></a>
+<a href="https://github.com/Niranjan20061907?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse-0D1219?style=for-the-badge&logo=github&logoColor=9D7CFF&labelColor=080B10" alt="Repositories" /></a>
 
 </div>
 
-<br />
+## `$ whoami`
 
----
+I'm a B.Tech Computer Science & Engineering student at **NIT Rourkela**. I build security tooling, machine-learning systems and numerical software, and I hold all three to the same standard: the code should be testable and the results reproducible. If a claim can't be measured, I don't make it.
 
-### 👋 **About Me**
+- **OT Security & Industrial Networking intern, Rockwell Automation.** Built [WinHardener](https://github.com/Niranjan20061907/WinHardener), a CIS-benchmark compliance and hardening tool for air-gapped Windows endpoints.
+- **Robotics Software Engineer, Team Tiburon.** NIT Rourkela's autonomous underwater vehicle team: ROS 2 nodes, control loops, sensor synchronisation.
+- **Currently building** the ML stage of [ai-threat-detection](https://github.com/Niranjan20061907/ai-threat-detection) and a SafeLine WAF attack/defence [home lab](https://github.com/Niranjan20061907/cybersecurity-home-lab).
 
-I'm a **B.Tech Computer Science** student at **NIT Rourkela**, focused on **software engineering** with a strong specialization in **cybersecurity and systems-level programming**. I recently completed an **OT Security & Industrial Networking internship at Rockwell Automation**, where I built a full-stack compliance and hardening tool for air-gapped industrial systems. I'm also a **Robotics Software Engineer** on **Team Tiburon**, NIT Rourkela's Autonomous Underwater Vehicle (AUV) team.
+## Featured work
 
-I like working close to the OS — registry internals, service hardening, process control — and shipping tools that are genuinely usable by non-experts, not just proof-of-concepts.
+<a href="https://github.com/Niranjan20061907/ai-threat-detection"><img src="assets/featured/ai-threat-detection.svg" width="100%" alt="AI Web Threat Detection" /></a>
 
-<br />
+A real-time web attack detector built step by step over nginx access logs.
+- Rule engine for SQLi, XSS, path traversal, command injection, Log4Shell, SSRF, CRLF injection, open redirects and scanners. Payloads are URL-decoded repeatedly first, so double-encoded attacks are caught too.
+- 29 per-request features and 13 per-IP sliding-window features. The windows are Redis sorted sets and catch brute force, error storms and floods.
+- **192 tests passing.** A hand-labelled log is the ground truth: every attack in the sample is caught, and normal traffic raises no false positives. Next: an autoencoder, random forest and isolation forest ensemble.
 
-### 🛡️ **Featured Project — WinHardener**
+<a href="https://github.com/Niranjan20061907/WinHardener"><img src="assets/featured/WinHardener.svg" width="100%" alt="WinHardener" /></a>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <h3>🛡️ WinHardener</h3>
-      <p><i>CIS Windows 11 Hardening & Compliance Tool</i></p>
-      <a href="https://github.com/Niranjan20061907/WinHardener">
-        <img src="https://img.shields.io/badge/View_Code-Repository-2ea44f?style=for-the-badge&logo=github" />
-      </a>
-    </td>
-    <td width="50%">
-      <b>The Problem:</b> Manual CIS compliance auditing on standalone, air-gapped OT/ICS Windows endpoints (HMIs, historians, engineering stations) is slow, error-prone, and doesn't scale.
-      <br /><br />
-      <b>The Solution:</b>
-      <ul>
-        <li>Built during my OT Security internship at <b>Rockwell Automation</b>.</li>
-        <li>Full-stack, zero-dependency, <b>air-gapped</b> Flask app — no CDNs, no internet required at runtime.</li>
-        <li>Maps to <b>57 controls</b> from the CIS Microsoft Windows 11 Benchmark v5.0.0 (password policy, account lockout, local policy, system services).</li>
-        <li>Applies all remediations in <b>under 10 seconds</b> via <code>secedit</code>, <code>reg.exe</code>, and <code>sc.exe</code> through Python <code>subprocess</code>.</li>
-        <li><b>RBAC</b> with hashed authentication — Admin (full remediation) vs Guest (read-only audit).</li>
-        <li><b>PDF compliance reporting</b> (fpdf2) and JSON audit logging for every policy change.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+CIS Microsoft Windows 11 Stand-alone Benchmark v5.0.0 auditing and remediation, built during my Rockwell Automation internship.
+- **57 controls:** password policy (7), account lockout (4), user rights (2), system services (44). Each one is traceable to its CIS ID.
+- Reads and applies policy through `secedit`, `net accounts`, `reg` and `sc.exe`. Admin/guest RBAC, JSON audit trail and PDF compliance reports.
+- No CDNs and no network calls at runtime, so it is safe to run inside isolated OT/ICS networks.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows_Registry-0078D6?style=flat-square&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/CIS_Benchmark-v5.0.0-2ea44f?style=flat-square" />
-</p>
+<a href="https://github.com/Niranjan20061907/rl-derivative-hedging"><img src="assets/featured/rl-derivative-hedging.svg" width="100%" alt="QuantLab: RL Derivative Hedging" /></a>
 
-<br />
+A reproducible simulation and backtesting engine that evaluates PPO hedging policies against analytical delta hedging.
+- Funded-portfolio ledger, a Gymnasium environment, seeded GBM paths and paired bootstrap confidence intervals. Validation and test seeds are kept strictly separate.
+- 3 training seeds × 6 volatility/cost scenarios × 1,000 held-out paths. **60 tests, CI on GitHub Actions.** The optimised engine runs 1.59× faster, with a maximum difference of 4.3e-14 from the reference.
+- **Reported as measured:** PPO did not beat daily delta hedging on terminal RMSE in any scenario. The write-up explains why.
 
-### 💻 **Tech Stack**
+## 01 — Security Engineering
 
-<table width="100%">
-<tr>
-<td valign="top" width="33%">
+<sub>THREAT DETECTION · LOG ANALYSIS · HARDENING &amp; COMPLIANCE · SECURE COMMUNICATION</sub>
 
-**Languages**
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,solidity" />
+| Project | What it does | Stack |
+|---|---|---|
+| [ai-threat-detection](https://github.com/Niranjan20061907/ai-threat-detection) | Signature and behavioural detection over nginx logs, with severity scoring | Python, Redis, pytest |
+| [WinHardener](https://github.com/Niranjan20061907/WinHardener) | CIS Windows 11 audit and one-click remediation for OT endpoints | Python, Flask, Windows policy tooling |
+| [cybersecurity-home-lab](https://github.com/Niranjan20061907/cybersecurity-home-lab) | Kali attacker vs. Ubuntu + DVWA behind a SafeLine WAF *(in progress)* | VMware Fusion, Linux |
+| [linux-system-monitor](https://github.com/Niranjan20061907/linux-system-monitor) | CPU, memory and disk snapshots written to timestamped reports | Python, psutil |
+| [robot_system_basics](https://github.com/Niranjan20061907/robot_system_basics) | Fernet-encrypted command channel over TCP, plus binary packet decoding | Python, cryptography |
 
-</td>
-<td valign="top" width="33%">
+## 02 — AI & Intelligent Systems
 
-**Backend & Systems**
-<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,git" />
-<br/><i>subprocess/winreg · secedit, reg.exe, sc.exe · RBAC & hashed auth</i>
+<sub>REINFORCEMENT LEARNING · ANOMALY DETECTION · NEURAL NETWORKS · LOCAL LLMs · COMPUTER VISION</sub>
 
-</td>
-<td valign="top" width="33%">
+| Project | What it does | Stack |
+|---|---|---|
+| [rl-derivative-hedging](https://github.com/Niranjan20061907/rl-derivative-hedging) | PPO hedging agents trained and benchmarked on identical held-out paths | PyTorch, Stable-Baselines3, Gymnasium |
+| [cnn_digit_recognition](https://github.com/Niranjan20061907/cnn_digit_recognition) | Keras CNN trained on MNIST, plus a draw-and-predict desktop app | TensorFlow, Tkinter |
+| [local-llm-lab](https://github.com/Niranjan20061907/local-llm-lab) | Running, streaming and timing Qwen3 8B locally through Ollama | Python, Ollama |
+| [opencv-image-features](https://github.com/Niranjan20061907/opencv-image-features) | Grayscale, blur, Canny edge and contour pipeline | OpenCV, NumPy |
 
-**ML / Data**
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,pandas" />
-<br/><i>Deep RL (PPO) · GBM market simulators · time-series regression</i>
+## 03 — Software & Research
 
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
+<sub>COMPUTATIONAL MATHEMATICS · NUMERICAL MODELLING · ROBOTICS · FULL-STACK SYSTEMS</sub>
 
-**Security / Networking**
-<br/>
-Wireshark · OT/ICS & SCADA hardening · CIS Benchmark compliance · air-gapped deployment · Windows Group Policy internals · VMware P2V
+| Project | What it does | Stack |
+|---|---|---|
+| [rl-derivative-hedging](https://github.com/Niranjan20061907/rl-derivative-hedging) | Black–Scholes pricing and Greeks, Monte Carlo GBM paths, bootstrap uncertainty | NumPy, SciPy |
+| [Order-flow-imbalances](https://github.com/Niranjan20061907/Order-flow-imbalances) | OFI features and baseline return/direction models on simulated order-book data | pandas, scikit-learn |
+| [tib-ros2](https://github.com/Niranjan20061907/tib-ros2) | ROS 2 packages: P-control tracking, 10 Hz timers, camera/IMU sync, encrypted telemetry | ROS 2 Jazzy, Python |
+| [Flowmint](https://github.com/Niranjan20061907/Flowmint) | Revenue-share NFTs with an off-chain API and a creator/investor dashboard | Solidity, FastAPI, Next.js |
+| [neetcode-submissions](https://github.com/Niranjan20061907/neetcode-submissions) | Data structures and algorithms practice | C++ |
 
-</td>
-<td valign="top" width="33%">
+## Toolbox
 
-**Web / Blockchain**
-<img src="https://skillicons.dev/icons?i=nextjs,solidity" />
-<br/><i>Smart contracts · off-chain indexing</i>
+```text
+languages   Python · C++ · C · Java · JavaScript · TypeScript · Solidity · SQL
+security    detection rules · log analysis · CIS hardening · Windows policy internals (secedit, reg, sc)
+            Wireshark · Kali Linux · OT/ICS & air-gapped deployment
+ai / ml     PyTorch · Stable-Baselines3 · Gymnasium · TensorFlow/Keras · scikit-learn · OpenCV · Ollama
+numerics    NumPy · SciPy · pandas · Monte Carlo simulation · Black–Scholes · bootstrap inference
+systems     Linux · ROS 2 · Redis · Flask · FastAPI · Next.js · Hardhat · Git · Docker
+```
 
-</td>
-<td valign="top" width="33%">
+## Telemetry
 
-**Tools**
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
+<img src="assets/stats.svg" width="100%" alt="GitHub statistics: repositories, contributions, streaks and language mix" />
+<img src="assets/activity.svg" width="100%" alt="Contribution activity over the last year" />
 
-</td>
-</tr>
-</table>
+<sub>Self-hosted cards, rebuilt daily from public data by <a href=".github/workflows/refresh-stats.yml">refresh-stats</a>. No third-party stats service is involved.</sub>
 
-<br />
-
-### 🚀 **Other Projects**
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <h3>🤖 Deep RL Derivative Hedging</h3>
-      <p><i>Autonomous Option Hedging Agent</i></p>
-      <a href="https://github.com/niranjan20061907/rl-derivative-hedging">
-        <img src="https://img.shields.io/badge/View_Code-Repository-2ea44f?style=for-the-badge&logo=github" />
-      </a>
-    </td>
-    <td width="50%">
-      <ul>
-        <li>Custom <code>Gymnasium</code> environment simulating market friction and transaction costs.</li>
-        <li>Trained a <b>PPO agent</b> to learn optimal hedging bands beyond classic Black-Scholes delta-hedging.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <h3>📉 Order Flow Imbalance (OFI)</h3>
-      <p><i>Market Microstructure Signal Research</i></p>
-      <a href="https://github.com/niranjan20061907/order-flow-imbalances">
-        <img src="https://img.shields.io/badge/View_Code-Repository-2ea44f?style=for-the-badge&logo=github" />
-      </a>
-    </td>
-    <td width="50%">
-      <ul>
-        <li>Engineered an OFI feature pipeline from raw limit order book tick data.</li>
-        <li>Linear/logistic regression models forecasting multi-horizon returns.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <h3>💸 Flowmint</h3>
-      <p><i>DeFi Revenue Tokenization Platform</i></p>
-      <a href="https://github.com/niranjan20061907/flowmint">
-        <img src="https://img.shields.io/badge/View_Code-Repository-2ea44f?style=for-the-badge&logo=github" />
-      </a>
-      <br/>
-      <a href="https://flowmint-f75h.onrender.com">
-        <img src="https://img.shields.io/badge/Live_Demo-Deploy-FF5722?style=flat-square&logo=html5" />
-      </a>
-    </td>
-    <td width="50%">
-      <ul>
-        <li><b>Solidity</b> smart contracts for revenue splitting and token minting.</li>
-        <li><b>FastAPI</b> backend for off-chain indexing, <b>Next.js</b> dashboard for real-time tracking.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-### 🌊 **Team Tiburon — Autonomous Underwater Vehicle Team**
-
-Robotics Software Engineer at NIT Rourkela's AUV team, working on autonomy software for underwater competition robots.
-
-<br />
-
-### 📊 **GitHub Analytics**
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Niranjan20061907&show_icons=true&theme=radical&hide_border=true&count_private=true" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niranjan20061907&layout=compact&theme=radical&hide_border=true" height="150" alt="languages graph" />
-</div>
+<div align="center"><sub><code>// security · intelligence · research</code></sub></div>
